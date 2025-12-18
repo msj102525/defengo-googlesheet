@@ -1,0 +1,6 @@
+pymysql
+gspread
+oauth2client
+python-dotenv
+sshtunnel
+paramiko==2.12.0
